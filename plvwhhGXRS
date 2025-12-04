@@ -1,0 +1,12 @@
+```python
+import random
+
+words = ['hello', 'world', 'python', 'program', 'random', 'code', 'generate']
+sentence = ''
+
+for _ in range(5):
+    word = random.choice(words)
+    sentence += word + ' '
+
+print(sentence)
+```
